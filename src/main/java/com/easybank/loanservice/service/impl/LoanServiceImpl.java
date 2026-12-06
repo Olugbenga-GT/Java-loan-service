@@ -36,6 +36,7 @@ public class LoanServiceImpl implements ILoanService {
         Loan newLoan = LoanMapper.mapToLoan(loanDto, new Loan());
         newLoan.setLoanNumber(generateLoanNumber());
         loanRepository.save(newLoan);
+        log.info("Created loan {}", newLoan.getLoanId());
     }
 
     private String generateLoanNumber() {
@@ -58,7 +59,7 @@ public class LoanServiceImpl implements ILoanService {
     }
 
     @Override
-    public LoanDto fetchLoan ( @RequestParam String loanNumber){
+    public LoanDto fetchLoan (@RequestParam String loanNumber){
         Loan loan = loanRepository.findByLoanNumber(loanNumber);
         if (loan == null) {
             throw new LoanNotFoundException("Loan not found for loan number: " + loanNumber);

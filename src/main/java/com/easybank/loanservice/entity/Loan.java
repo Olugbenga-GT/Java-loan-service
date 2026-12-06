@@ -5,6 +5,7 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 
 import java.math.BigDecimal;
+import java.util.UUID;
 
 @EqualsAndHashCode(callSuper = true)
 @Entity
@@ -13,8 +14,8 @@ import java.math.BigDecimal;
 public class Loan extends  BaseEntity{
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long loanId;
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID loanId;
 
     private String mobileNumber;
 

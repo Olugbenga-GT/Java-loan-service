@@ -13,10 +13,11 @@ public class LoanMapper {
     public static LoanDto mapToLoanDto(Loan loan, LoanDto loanDto) {
         loanDto.setLoanAmount(loan.getLoanAmount());
         loanDto.setLoanType(loan.getLoanType());
-        loanDto.setLoanNumber(loan.getLoanNumber());
+
         loanDto.setMobileNumber(loan.getMobileNumber());
-        loanDto.setAmountPaid(loan.getAmountPaid());
-        loanDto.setOutstandingAmount(loan.getOutstandingAmount());
+//        loanDto.setAmountPaid(loan.getAmountPaid());
+//        loanDto.setOutstandingAmount(loan.getOutstandingAmount());
+//        loanDto.setLoanNumber(loan.getLoanNumber());
         return loanDto;
     }
 

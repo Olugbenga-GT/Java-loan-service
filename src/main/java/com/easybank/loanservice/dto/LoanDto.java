@@ -19,10 +19,10 @@ public class LoanDto {
     @Positive(message = "Loan amount must be greater than zero")
     private BigDecimal loanAmount;
 
-    private String loanNumber;
+//    private String loanNumber;
+//
+//    private BigDecimal amountPaid;
 
-    private BigDecimal amountPaid;
-
-    private BigDecimal outstandingAmount;
+//    private BigDecimal outstandingAmount;
 
 }
